@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sellentt": {
+      "type": "http",
+      "url": "https://mcp.sellentt.com.br/mcp"
+    }
+  }
+}

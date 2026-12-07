@@ -1,0 +1,9 @@
+{
+  "name": "sellentt",
+  "description": "Roteiros comerciais sobre os dados da Sellentt: agenda de recompra, preparo de contato, pedido de recompra, reunião da equipe, raio-x da carteira e pedidos parados.",
+  "version": "5.1.0",
+  "author": {"name": "Sellentt", "url": "https://sellentt.com.br"},
+  "homepage": "https://sellentt.com.br",
+  "license": "MIT",
+  "keywords": ["sales", "crm", "orders", "sellentt"]
+}
