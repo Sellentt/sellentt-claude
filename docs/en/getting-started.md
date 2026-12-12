@@ -32,6 +32,14 @@ The connection stays active across conversations. It ends if you change your pas
 - "Which orders are waiting for approval?"
 - "What grew and what fell in sales by product in the last 30 days?"
 
+## Portfolio analysis in version 6
+
+Ask “Which categories have fewer buyers despite higher sales?” or “Which active customers in my portfolio have reduced their assortment?” Managers can prepare a meeting with up to five accounts belonging to a single representative. Representatives can only work within their own portfolio. Segment comparisons require at least ten other eligible accounts in the same portfolio.
+
+Choose one of the six most recent closed months. The analysis uses six months ending at that cutoff and up to two complete subsequent months for follow-up. It uses positive BI purchases from the currently assigned representative for accounts with a single active assignment. Returns are not deducted. These figures can differ from company totals. A purchase alone does not establish that a visit or an agreed action took place.
+
+Availability depends on company settings and the account's permissions. Ask Claude to check `whoami` for `analise_carteira=6`. Existing queries remain available according to your role.
+
 ## Tools
 
 | Tool | What it does |

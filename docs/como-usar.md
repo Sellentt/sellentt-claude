@@ -32,6 +32,16 @@ A conexão fica ativa sem você precisar entrar de novo a cada conversa. Ela é 
 - "Quais pedidos estão parados em aprovação?"
 - "O que subiu e o que caiu nas vendas por produto nos últimos 30 dias?"
 
+## Análise de carteira na versão 6
+
+Pergunte “Quais categorias têm menos compradores apesar do crescimento de vendas?” ou “Quais clientes da minha carteira continuam comprando, mas reduziram o mix?”. Na análise ampliada, a Sellentt separa inatividade de perda de categoria, identifica a recorrência e acompanha uma segunda compra. Para uma reunião individual, peça até cinco casos de um único representante.
+
+O proprietário e a direção só acessam o conjunto concedido à conta. O gestor vê sua equipe ou região. O vendedor vê somente a própria carteira. As comparações de segmento ficam na mesma carteira e exigem pelo menos dez outras lojas elegíveis. Lojas sem histórico observado precisam de qualificação antes de um contato.
+
+Peça o mês fechado desejado entre os seis mais recentes. O sistema considera os seis meses terminados naquele mês e, para retrospectiva, até dois meses completos posteriores. A base ampliada usa as compras positivas do BI do vendedor de cada loja com vínculo atual único, sem abater devoluções. Os totais podem diferir dos relatórios gerais. Uma competência incompleta ou uma lista parcial não prova que um item deixou de ser comprado.
+
+A função depende de habilitação por empresa e das permissões da conexão. Peça ao Claude para verificar `whoami`. O retorno `analise_carteira=6` indica disponibilidade. Se a função não estiver ativa, as consultas habituais permanecem disponíveis conforme o perfil.
+
 ## Ferramentas
 
 | Ferramenta | O que faz |
