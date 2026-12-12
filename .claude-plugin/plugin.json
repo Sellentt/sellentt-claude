@@ -4,6 +4,7 @@
   "version": "6.0.0",
   "author": {"name": "Sellentt", "url": "https://sellentt.com.br"},
   "homepage": "https://sellentt.com.br",
+  "privacyPolicyUrl": "https://github.com/Sellentt/sellentt-claude/blob/main/docs/en/privacy.md",
   "license": "MIT",
   "keywords": ["sales", "crm", "orders", "sellentt"]
 }
