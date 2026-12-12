@@ -1,9 +1,10 @@
 {
   "name": "sellentt",
-  "description": "Roteiros comerciais sobre os dados da Sellentt: agenda de recompra, preparo de contato, pedido de recompra, reunião da equipe, raio-x da carteira e pedidos parados.",
-  "version": "5.1.0",
+  "description": "Treze roteiros comerciais da Sellentt para gestão da carteira, mix, recompra, concentração, reuniões e acompanhamento de pedidos.",
+  "version": "6.0.0",
   "author": {"name": "Sellentt", "url": "https://sellentt.com.br"},
   "homepage": "https://sellentt.com.br",
+  "privacyPolicyUrl": "https://github.com/Sellentt/sellentt-claude/blob/main/docs/en/privacy.md",
   "license": "MIT",
   "keywords": ["sales", "crm", "orders", "sellentt"]
 }
