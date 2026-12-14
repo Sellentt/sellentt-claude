@@ -8,6 +8,20 @@ Converse sobre sua carteira, investigue mudanças no mix e prepare a reunião co
 
 A análise de carteira depende da configuração da empresa, do perfil e das permissões de venda e de carteira. Sem essa opção, os roteiros continuam usando as consultas habituais. A versão do conector e a disponibilidade da análise podem ser conferidas pela ferramenta `whoami`.
 
+## Instalar pelo catálogo da Sellentt
+
+**No Claude**, abra [Personalizar](https://claude.ai/customize) → **Plugins** → **Adicionar** → **Adicionar marketplace** → **Adicionar de um repositório**. Informe `Sellentt/sellentt-claude`, confira a origem no GitHub e selecione o plugin **Sellentt** para instalar. A organização precisa permitir catálogos externos. [Orientações do Claude](https://support.claude.com/en/articles/13837440-use-plugins-in-claude).
+
+**No Claude Code**, execute este comando na sessão interativa.
+
+```text
+/plugin install sellentt --marketplace Sellentt/sellentt-claude
+```
+
+Se você já usa o plugin, confira primeiro os roteiros disponíveis. Se já houver um conector da Sellentt, mantenha a conexão existente e evite cadastrar o mesmo endereço duas vezes. Para a primeira autorização, entre na Sellentt, confira a empresa e o perfil e aprove o acesso. No Claude Code, use `/mcp` para conferir a conexão.
+
+O repositório é o catálogo mantido pela própria Sellentt. A instalação por esse caminho independe da listagem no diretório público da Anthropic.
+
 ## Quatro roteiros para todos os perfis
 
 - **Agenda do dia** · Quem procurar hoje e por quê, pela recompra em atraso.
