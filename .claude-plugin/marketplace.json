@@ -1,0 +1,18 @@
+{
+  "name": "sellentt",
+  "owner": {
+    "name": "Sellentt",
+    "email": "suporte@sellentt.com.br"
+  },
+  "metadata": {
+    "description": "Catálogo da Sellentt para análise de carteira, mix de produtos e gestão de vendas."
+  },
+  "plugins": [
+    {
+      "name": "sellentt",
+      "source": "./",
+      "description": "Organize recompras, identifique perdas de mix e prepare reuniões comerciais com os dados que seu perfil pode consultar.",
+      "category": "sales"
+    }
+  ]
+}
