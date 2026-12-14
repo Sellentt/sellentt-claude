@@ -1,9 +1,13 @@
 {
   "name": "sellentt",
-  "description": "Treze roteiros comerciais da Sellentt para gestão da carteira, mix, recompra, concentração, reuniões e acompanhamento de pedidos.",
-  "version": "6.0.0",
+  "description": "Priorize recompras, encontre lojas que reduziram o mix e investigue categorias que cresceram em vendas e perderam compradores.",
+  "version": "6.0.2",
   "author": {"name": "Sellentt", "url": "https://sellentt.com.br"},
   "homepage": "https://sellentt.com.br",
+  "repository": "https://github.com/Sellentt/sellentt-claude",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Sellentt/sellentt-claude/blob/main/docs/como-usar.md",
+  "supportUrl": "https://github.com/Sellentt/sellentt-claude/blob/main/docs/como-usar.md#suporte",
   "privacyPolicyUrl": "https://github.com/Sellentt/sellentt-claude/blob/main/docs/en/privacy.md",
   "license": "MIT",
   "keywords": ["sales", "crm", "orders", "sellentt"]
