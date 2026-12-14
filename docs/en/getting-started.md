@@ -49,20 +49,24 @@ Availability depends on company settings and the account's permissions. Ask Clau
 | `customer_brief` | Cadence, recent orders, suggested basket, last price paid and terms of the last order |
 | `customers_search` | Finds a customer in your accounts by name or code |
 | `orders_list` | Orders in a period, with status, pending approvals and integration |
-| `sales_summary` | Sales by month and, for managers and administrators, by rep |
-| `team_overview` | Per rep: sales, active customers, overdue accounts, revenue at risk and target (managers and administrators) |
+| `sales_summary` | Monthly sales, orders and buyers within the authorized scope |
+| `team_overview` | Team totals for sales, buyers, overdue accounts, revenue at risk and target. A separate name lookup returns a portfolio ID only |
 | `approvals_queue` | Orders waiting for approval, for how long and what is missing |
 | `open_quotes` | Quotes not yet converted, by age and value |
-| `sales_breakdown` | Sales by customer, product, category, rep or state against the previous period |
+| `sales_breakdown` | Sales by customer, product, category or state against the previous period |
 | `get_policy`, `explicar_config` | Explain the company's commercial rules (administrators) |
 | `prepare_order` | Builds the basket and returns the review link in Sellentt |
 | `prepare_task`, `prepare_customer` | Leave a task or a customer record ready for you to confirm in Sellentt |
 | `order_status` | Tells whether a prepared order became an order and its status |
 | `outcomes` | How many prepared actions became orders and how fast |
 
-## The connector never writes on its own
+## Preparing a sales meeting
 
-No tool creates an order, a task or a customer. When you ask it to prepare an order:
+In Claude and Claude Code, managers see team totals. They can select one portfolio to review up to five accounts. Use the portfolio ID or the representative’s full name. An exact, unique match returns only the ID. For duplicate names, incomplete results or teams of 100 or more, supply the ID shown in Sellentt. The connector does not score or rank people. A gap between purchases does not tell you whether a visit took place.
+
+## Confirming a draft
+
+The connector saves a temporary draft in Sellentt. You have 12 hours to confirm an order or 15 minutes to confirm a task or customer record. These are confirmation windows. Data retention is described in the [privacy notice](privacy.md).
 
 1. Claude builds the basket and returns a link.
 2. You open the link with your account in Sellentt. Customer, items and, when possible, the terms of the last order are already filled in.

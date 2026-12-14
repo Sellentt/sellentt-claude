@@ -51,20 +51,26 @@ A função depende de habilitação por empresa e das permissões da conexão. P
 | Resumo do cliente | Cadência, últimos pedidos, cesta sugerida, último preço pago e condições do último pedido |
 | Buscar clientes | Acha um cliente da sua carteira por nome ou código |
 | Pedidos do período | Pedidos digitados, com situação, pendências de aprovação e integração |
-| Resumo de vendas | Vendas por mês e, para gestor e administrador, por vendedor |
-| Quadro da equipe | Por vendedor: vendas, positivação, carteira em atraso, valor em risco e meta (gestor e administrador) |
+| Resumo de vendas | Vendas, pedidos e compradores por mês no recorte autorizado |
+| Visão da equipe | Totais de vendas, positivação, carteira em atraso, valor em risco e meta da equipe. Também permite localizar uma carteira pelo nome completo, em consulta separada |
 | Pedidos em aprovação | Pedidos parados em aprovação, há quantos dias e o que falta |
 | Orçamentos em aberto | Orçamentos ainda não convertidos, por idade e valor |
-| Vendas por dimensão | Vendas por cliente, produto, categoria, vendedor ou UF contra o período anterior |
+| Vendas por dimensão | Vendas por cliente, produto, categoria ou UF contra o período anterior |
 | Política comercial e Explicar configuração | Explicam as regras comerciais da empresa (administrador) |
 | Preparar pedido | Monta a cesta e devolve o link de conferência no painel |
 | Preparar tarefa e Preparar cadastro de cliente | Deixam a tarefa ou o cadastro prontos para você confirmar no painel |
 | Recibo do pedido | Diz se a preparação virou pedido e em que situação ele está |
 | Resultado das preparações | Quantas preparações viraram pedido e em quanto tempo |
 
-## O conector não grava nada sozinho
+## Como preparar uma reunião
 
-Nenhuma ferramenta cria pedido, tarefa ou cliente. Quando você pede para preparar um pedido:
+No Claude e no Claude Code, use os totais da equipe para localizar uma perda de distribuição. Depois peça uma pauta com até cinco clientes de uma única carteira escolhida por você. Indique o código da carteira ou o nome completo do representante. A busca pelo nome devolve somente o código de uma correspondência única. Com homônimos, lista incompleta ou cem ou mais representantes, informe o código que aparece na Sellentt.
+
+As análises priorizam lojas, produtos e documentos. Os roteiros não comparam pessoas nem atribuem notas. Um cliente sem compra pode ter sido visitado. Verifique o histórico do pedido antes de sugerir o próximo contato.
+
+## Como confirmar uma prévia
+
+O conector salva uma prévia na Sellentt. Você pode confirmar um pedido em até 12 horas ou uma tarefa ou cadastro em até 15 minutos. Esses prazos limitam a confirmação. O [aviso de privacidade](privacidade.md) explica a retenção dos registros.
 
 1. O Claude monta a cesta e devolve um link.
 2. Você abre o link com a sua conta no painel da Sellentt. O cliente, os itens e, quando possível, as condições do último pedido já vêm preenchidos.
