@@ -16,9 +16,7 @@ Para habilitar o módulo na sua empresa, fale com o suporte da Sellentt.
 
 ## Como conectar
 
-1. No Claude, abra **Configurações** → **Conectores** e procure por **Sellentt** (ou adicione um conector personalizado com o endereço `https://mcp.sellentt.com.br/mcp`).
-2. Clique em **Conectar**. O painel da Sellentt abre para você entrar com a sua conta.
-3. Confira a empresa e as permissões e aprove.
+A conexão com a Sellentt é autorizada no painel da própria empresa. Antes de aprovar o acesso, confira se a empresa, o perfil e as permissões correspondem à carteira que você quer consultar. Uma conexão já autorizada pode ser reutilizada.
 
 A conexão fica ativa sem você precisar entrar de novo a cada conversa. Ela é encerrada se você trocar a senha, encerrar as sessões da conta ou desconectar no Claude.
 

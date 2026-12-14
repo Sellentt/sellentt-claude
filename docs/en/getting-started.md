@@ -16,9 +16,7 @@ To enable the module for your company, contact Sellentt support.
 
 ## Connecting
 
-1. In Claude, open **Settings** → **Connectors** and look for **Sellentt** (or add a custom connector with the address `https://mcp.sellentt.com.br/mcp`).
-2. Click **Connect**. Sellentt opens for you to sign in with your account.
-3. Check the company and permissions and approve.
+Authorize the connection in your Sellentt panel. Check that the company, role and permissions match the accounts you intend to review before granting access. You can keep using an existing connection.
 
 The connection stays active across conversations. It ends if you change your password, end your account sessions or disconnect in Claude.
 
