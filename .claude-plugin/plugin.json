@@ -1,7 +1,7 @@
 {
   "name": "sellentt",
   "description": "Priorize recompras, encontre lojas que reduziram o mix e investigue categorias que cresceram em vendas e perderam compradores.",
-  "version": "6.0.2",
+  "version": "6.0.3",
   "author": {"name": "Sellentt", "url": "https://sellentt.com.br"},
   "homepage": "https://sellentt.com.br",
   "repository": "https://github.com/Sellentt/sellentt-claude",

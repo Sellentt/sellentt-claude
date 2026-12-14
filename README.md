@@ -1,6 +1,6 @@
 # Sellentt para o Claude
 
-## Versão 6.0.2
+## Versão 6.0.3
 
 Organize a próxima visita, identifique recompras em atraso e descubra em quais linhas a venda cresceu enquanto o número de lojas compradoras caiu. Os 13 roteiros usam o conector Sellentt existente. A disponibilidade das 17 ferramentas depende da conta e das permissões da empresa.
 
@@ -10,19 +10,7 @@ No Claude e no Claude Code, as análises da equipe são agregadas. Você pode in
 
 A análise de carteira depende da configuração da empresa, do perfil e das permissões de venda e de carteira. Sem essa opção, os roteiros continuam usando as consultas habituais. A versão do conector e a disponibilidade da análise podem ser conferidas pela ferramenta `whoami`.
 
-## Instalar pelo catálogo da Sellentt
-
-**No Claude**, abra [Personalizar](https://claude.ai/customize) → **Plugins** → **Adicionar** → **Adicionar marketplace** → **Adicionar de um repositório**. Informe `Sellentt/sellentt-claude`, confira a origem no GitHub e selecione o plugin **Sellentt** para instalar. A organização precisa permitir catálogos externos. [Orientações do Claude](https://support.claude.com/en/articles/13837440-use-plugins-in-claude).
-
-**No Claude Code**, execute este comando na sessão interativa.
-
-```text
-/plugin install sellentt --marketplace Sellentt/sellentt-claude
-```
-
-Se você já usa o plugin, confira primeiro os roteiros disponíveis. Se já houver um conector da Sellentt, mantenha a conexão existente e evite cadastrar o mesmo endereço duas vezes. Para a primeira autorização, entre na Sellentt, confira a empresa e o perfil e aprove o acesso. No Claude Code, use `/mcp` para conferir a conexão.
-
-O repositório é o catálogo mantido pela própria Sellentt. A instalação por esse caminho independe da listagem no diretório público da Anthropic.
+O catálogo da Sellentt atende ao Claude e ao Claude Code. A [página de versões](https://github.com/Sellentt/sellentt-claude/releases/latest) reúne o pacote oficial e as orientações para cada ambiente. Quem já usa a Sellentt pode manter a conexão atual.
 
 ## Quatro roteiros para todos os perfis
 
@@ -64,7 +52,7 @@ Quando você pede uma preparação, a Sellentt salva uma prévia temporária e d
 
 ## Dados utilizados
 
-O plugin se comunica apenas com o conector declarado em `.mcp.json`. Ele envia à Sellentt os parâmetros necessários para cada consulta ou prévia. O Claude recebe os resultados autorizados, que podem incluir nomes de lojas, produtos, datas, quantidades e valores. A Sellentt registra o uso das ferramentas. Consulte o [aviso de privacidade](docs/privacidade.md) para conhecer os dados, a retenção e o canal de exclusão.
+O plugin se comunica apenas com o conector da Sellentt. Ele envia à Sellentt os parâmetros necessários para cada consulta ou prévia. O Claude recebe os resultados autorizados, que podem incluir nomes de lojas, produtos, datas, quantidades e valores. A Sellentt registra o uso das ferramentas. Consulte o [aviso de privacidade](docs/privacidade.md) para conhecer os dados, a retenção e o canal de exclusão.
 
 ## Suporte
 
